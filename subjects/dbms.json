@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "10000000-0000-4000-8000-000000000011",
   "slug": "dbms",
   "name": "Database Management Systems",
   "code": "0322302",
@@ -9,6 +10,9 @@
   "academicYear": "2026-27",
   "description": "Relational model, SQL, normalisation, transactions, and indexing for the MSU BCA III paper (0322302).",
   "syllabusUrl": "https://www.ipu.ac.in/",
+  "indexable": true,
+  "indexingStatus": "indexable",
+  "createdAt": "2026-11-10T09:10:00.000Z",
   "updatedAt": "2026-12-08T12:30:00.000Z",
   "resources": [
     {

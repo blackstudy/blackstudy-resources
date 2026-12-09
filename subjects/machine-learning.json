@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "10000000-0000-4000-8000-000000000024",
   "slug": "machine-learning",
   "name": "Machine Learning",
   "code": "BCA-601",
@@ -9,6 +10,9 @@
   "academicYear": null,
   "description": "Supervised and unsupervised learning, model evaluation and responsible use.",
   "syllabusUrl": null,
+  "indexable": true,
+  "indexingStatus": "indexable",
+  "createdAt": "2026-11-10T09:23:00.000Z",
   "updatedAt": "2026-11-10T09:23:00.000Z",
   "resources": []
 }

@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "10000000-0000-4000-8000-000000000002",
   "slug": "programming-in-c",
   "name": "Programming in C",
   "code": "BCA-102",
@@ -9,6 +10,9 @@
   "academicYear": null,
   "description": "C syntax, loops, functions, arrays, pointers and structures, with small programs.",
   "syllabusUrl": null,
+  "indexable": true,
+  "indexingStatus": "indexable",
+  "createdAt": "2026-11-10T09:01:00.000Z",
   "updatedAt": "2026-11-24T08:45:00.000Z",
   "resources": [
     {

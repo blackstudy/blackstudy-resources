@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "10000000-0000-4000-8000-000000000017",
   "slug": "python-programming",
   "name": "Python Programming",
   "code": "0322303",
@@ -9,6 +10,9 @@
   "academicYear": null,
   "description": "Variables, loops, functions, files and common libraries for the December exam.",
   "syllabusUrl": null,
+  "indexable": true,
+  "indexingStatus": "indexable",
+  "createdAt": "2026-11-10T09:16:00.000Z",
   "updatedAt": "2026-11-25T11:45:00.000Z",
   "resources": [
     {

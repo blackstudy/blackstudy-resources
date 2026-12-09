@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "10000000-0000-4000-8000-000000000014",
   "slug": "computer-networks",
   "name": "Computer Networks",
   "code": "BCA-304",
@@ -9,6 +10,9 @@
   "academicYear": "2026-27",
   "description": "OSI and TCP/IP, IP addressing, routing and network security basics.",
   "syllabusUrl": "https://www.ipu.ac.in/",
+  "indexable": true,
+  "indexingStatus": "indexable",
+  "createdAt": "2026-11-10T09:13:00.000Z",
   "updatedAt": "2026-12-06T00:00:00.000Z",
   "resources": [
     {

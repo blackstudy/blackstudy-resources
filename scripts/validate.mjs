@@ -33,9 +33,16 @@ const COPYRIGHT = [
   "unknown",
 ];
 const LINK_STATUSES = ["unknown", "working", "redirected", "unavailable"];
+const INDEXING_STATUSES = [
+  "indexable",
+  "noindex",
+  "temporarily_unavailable",
+  "not_eligible",
+];
 
 const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const ISO_RE = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{3})?Z$/;
+const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 /** The link audit writes a calendar date, not a timestamp. */
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const YEAR_RE = /^\d{4}-\d{2}$/;
@@ -97,6 +104,18 @@ for (const file of files) {
   }
   if (data.syllabusUrl != null && !isUrl(data.syllabusUrl)) {
     fail(rel, `"syllabusUrl" must be an https URL or a site-relative path`);
+  }
+  if (!UUID_RE.test(String(data.id ?? ""))) {
+    fail(rel, `"id" must be a UUID (the D1 subjects.id)`);
+  }
+  if (typeof data.indexable !== "boolean") {
+    fail(rel, `"indexable" must be a boolean`);
+  }
+  if (!INDEXING_STATUSES.includes(data.indexingStatus)) {
+    fail(rel, `"indexingStatus" must be one of: ${INDEXING_STATUSES.join(", ")}`);
+  }
+  if (!ISO_RE.test(String(data.createdAt ?? ""))) {
+    fail(rel, `"createdAt" must be an ISO-8601 UTC timestamp (…Z)`);
   }
 
   if (!Array.isArray(data.resources)) {

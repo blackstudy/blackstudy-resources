@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "10000000-0000-4000-8000-000000000009",
   "slug": "computer-organisation",
   "name": "Computer Organisation and Architecture",
   "code": "BCA-204",
@@ -9,6 +10,9 @@
   "academicYear": null,
   "description": "CPU design, memory hierarchy, instruction sets and input/output.",
   "syllabusUrl": null,
+  "indexable": true,
+  "indexingStatus": "indexable",
+  "createdAt": "2026-11-10T09:08:00.000Z",
   "updatedAt": "2026-11-10T09:08:00.000Z",
   "resources": []
 }

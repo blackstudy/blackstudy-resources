@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "10000000-0000-4000-8000-000000000001",
   "slug": "computer-fundamentals",
   "name": "Computer Fundamentals",
   "code": "BCA-101",
@@ -9,6 +10,9 @@
   "academicYear": null,
   "description": "Hardware, software, number systems and the basics every later subject uses.",
   "syllabusUrl": null,
+  "indexable": true,
+  "indexingStatus": "indexable",
+  "createdAt": "2026-11-10T09:00:00.000Z",
   "updatedAt": "2026-11-10T09:00:00.000Z",
   "resources": []
 }

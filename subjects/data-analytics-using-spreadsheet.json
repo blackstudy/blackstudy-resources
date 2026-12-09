@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "10000000-0000-4000-8000-000000000029",
   "slug": "data-analytics-using-spreadsheet",
   "name": "Basics of Data Analytics Using Spreadsheet",
   "code": "0322305",
@@ -9,6 +10,9 @@
   "academicYear": null,
   "description": "Charts, pivot tables and basic statistics for the December exam.",
   "syllabusUrl": null,
+  "indexable": true,
+  "indexingStatus": "indexable",
+  "createdAt": "2026-12-02T09:30:00.000Z",
   "updatedAt": "2026-12-02T09:30:00.000Z",
   "resources": []
 }

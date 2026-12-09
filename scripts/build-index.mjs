@@ -25,6 +25,7 @@ const files = readdirSync(subjectsDir)
 const subjects = files.map((file) => {
   const data = JSON.parse(readFileSync(join(subjectsDir, file), "utf8"));
   return {
+    id: data.id,
     slug: data.slug,
     name: data.name,
     code: data.code,
@@ -33,6 +34,10 @@ const subjects = files.map((file) => {
     semester: data.semester,
     academicYear: data.academicYear ?? null,
     description: data.description,
+    syllabusUrl: data.syllabusUrl ?? null,
+    indexable: data.indexable,
+    indexingStatus: data.indexingStatus,
+    createdAt: data.createdAt,
     resourceCount: Array.isArray(data.resources) ? data.resources.length : 0,
     updatedAt: data.updatedAt,
   };

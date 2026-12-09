@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "10000000-0000-4000-8000-000000000016",
   "slug": "web-technologies",
   "name": "Web Technologies",
   "code": "BCA-401",
@@ -9,6 +10,9 @@
   "academicYear": null,
   "description": "HTML, CSS, JavaScript, HTTP and the basics of server-side code.",
   "syllabusUrl": null,
+  "indexable": true,
+  "indexingStatus": "indexable",
+  "createdAt": "2026-11-10T09:15:00.000Z",
   "updatedAt": "2026-11-18T13:15:00.000Z",
   "resources": [
     {

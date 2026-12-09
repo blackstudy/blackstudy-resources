@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "10000000-0000-4000-8000-000000000022",
   "slug": "cyber-security",
   "name": "Cyber Security",
   "code": "BCA-503",
@@ -9,6 +10,9 @@
   "academicYear": null,
   "description": "Common attacks, web security, basic cryptography and incident response.",
   "syllabusUrl": null,
+  "indexable": true,
+  "indexingStatus": "indexable",
+  "createdAt": "2026-11-10T09:21:00.000Z",
   "updatedAt": "2026-11-15T15:25:00.000Z",
   "resources": [
     {

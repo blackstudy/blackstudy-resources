@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "10000000-0000-4000-8000-000000000010",
   "slug": "environmental-studies",
   "name": "Environmental Studies",
   "code": "BCA-205",
@@ -9,6 +10,9 @@
   "academicYear": null,
   "description": "Ecosystems, natural resources, pollution and sustainable living.",
   "syllabusUrl": null,
+  "indexable": true,
+  "indexingStatus": "indexable",
+  "createdAt": "2026-11-10T09:09:00.000Z",
   "updatedAt": "2026-11-10T09:09:00.000Z",
   "resources": []
 }

@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "10000000-0000-4000-8000-000000000019",
   "slug": "microprocessors",
   "name": "Microprocessors and Assembly Language",
   "code": "BCA-404",
@@ -9,6 +10,9 @@
   "academicYear": null,
   "description": "8085 architecture, instruction sets, addressing modes, and assembly programs.",
   "syllabusUrl": null,
+  "indexable": true,
+  "indexingStatus": "indexable",
+  "createdAt": "2026-11-10T09:18:00.000Z",
   "updatedAt": "2026-11-10T09:18:00.000Z",
   "resources": []
 }

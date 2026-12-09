@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "10000000-0000-4000-8000-0000000000c1",
   "slug": "class-10-cbse-maths",
   "name": "Mathematics",
   "code": "041",
@@ -9,6 +10,9 @@
   "academicYear": null,
   "description": "Class 10 CBSE Mathematics: kya padhte hain (number systems, algebra, coordinate geometry, geometry, trigonometry, statistics aur probability), kaise padhte hain (formula sheet, 20 mixed questions, previous-year paper), aur kyun zaroori hai (logic, board exam me scoring subject, Class 11-12 aur competitive exams ka foundation).",
   "syllabusUrl": null,
+  "indexable": true,
+  "indexingStatus": "indexable",
+  "createdAt": "2026-12-06T11:55:00.000Z",
   "updatedAt": "2026-12-06T11:55:00.000Z",
   "resources": [
     {

@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "10000000-0000-4000-8000-000000000025",
   "slug": "big-data-analytics",
   "name": "Big Data Analytics",
   "code": "BCA-602",
@@ -9,6 +10,9 @@
   "academicYear": null,
   "description": "Distributed storage, MapReduce, Spark, and analytical pipelines.",
   "syllabusUrl": null,
+  "indexable": true,
+  "indexingStatus": "indexable",
+  "createdAt": "2026-11-10T09:24:00.000Z",
   "updatedAt": "2026-11-10T09:24:00.000Z",
   "resources": []
 }

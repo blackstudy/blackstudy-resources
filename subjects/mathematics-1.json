@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "10000000-0000-4000-8000-000000000003",
   "slug": "mathematics-1",
   "name": "Mathematics I",
   "code": "BCA-103",
@@ -9,6 +10,9 @@
   "academicYear": null,
   "description": "Sets, matrices, sequences, and the calculus needed for computer science.",
   "syllabusUrl": null,
+  "indexable": true,
+  "indexingStatus": "indexable",
+  "createdAt": "2026-11-10T09:02:00.000Z",
   "updatedAt": "2026-11-10T09:02:00.000Z",
   "resources": []
 }

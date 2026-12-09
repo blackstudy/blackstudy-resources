@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "10000000-0000-4000-8000-000000000026",
   "slug": "internet-of-things",
   "name": "Internet of Things",
   "code": "BCA-603",
@@ -9,6 +10,9 @@
   "academicYear": null,
   "description": "Sensors, embedded boards, protocols, and a small connected project.",
   "syllabusUrl": null,
+  "indexable": true,
+  "indexingStatus": "indexable",
+  "createdAt": "2026-11-10T09:25:00.000Z",
   "updatedAt": "2026-11-10T09:25:00.000Z",
   "resources": []
 }

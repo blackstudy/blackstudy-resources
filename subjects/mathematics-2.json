@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "10000000-0000-4000-8000-000000000008",
   "slug": "mathematics-2",
   "name": "Mathematics II",
   "code": "BCA-203",
@@ -9,6 +10,9 @@
   "academicYear": null,
   "description": "Probability, statistics and discrete maths for computing.",
   "syllabusUrl": null,
+  "indexable": true,
+  "indexingStatus": "indexable",
+  "createdAt": "2026-11-10T09:07:00.000Z",
   "updatedAt": "2026-11-10T09:07:00.000Z",
   "resources": []
 }

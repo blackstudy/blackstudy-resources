@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "id": "10000000-0000-4000-8000-000000000028",
   "slug": "probability-statistics",
   "name": "Probability & Statistics",
   "code": "0322301",
@@ -9,6 +10,9 @@
   "academicYear": "2026-27",
   "description": "Statistics, probability, distributions, sampling, estimation and hypothesis testing for the December exam.",
   "syllabusUrl": "https://www.ipu.ac.in/",
+  "indexable": true,
+  "indexingStatus": "indexable",
+  "createdAt": "2026-12-02T09:30:00.000Z",
   "updatedAt": "2026-12-06T00:00:00.000Z",
   "resources": [
     {
