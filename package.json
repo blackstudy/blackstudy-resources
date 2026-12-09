@@ -1,0 +1,12 @@
+{
+  "name": "blackstudy-resources",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Subject link manifests for BlackStudy, served to the browser via jsDelivr.",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "index": "node scripts/build-index.mjs",
+    "check": "node scripts/validate.mjs && node scripts/build-index.mjs --check"
+  }
+}

@@ -1,0 +1,7 @@
+# OS junk — git has no business tracking it.
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Nothing here needs dependencies, but never commit them by accident.
+node_modules/

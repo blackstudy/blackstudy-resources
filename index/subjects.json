@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "contentUpdatedAt": "2026-12-09T00:00:00.000Z",
+  "subjectCount": 1,
+  "resourceCount": 3,
+  "subjects": [
+    {
+      "slug": "dbms",
+      "name": "Database Management Systems",
+      "code": "0322302",
+      "programme": "BCA",
+      "university": "Maa Shakumbhari University",
+      "semester": 3,
+      "academicYear": "2026-27",
+      "description": "Relational model, SQL, normalisation, transactions, and indexing for the MSU BCA III paper (0322302).",
+      "resourceCount": 3,
+      "updatedAt": "2026-12-09T00:00:00.000Z"
+    }
+  ]
+}

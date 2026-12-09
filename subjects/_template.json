@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "slug": "my-subject",
+  "name": "My Subject",
+  "code": "BCA-000",
+  "programme": "BCA",
+  "university": "Example University",
+  "semester": 1,
+  "academicYear": "2026-27",
+  "description": "One or two sentences a student would recognise the subject by.",
+  "syllabusUrl": null,
+  "updatedAt": "2026-12-09T00:00:00.000Z",
+  "resources": [
+    {
+      "slug": "example-resource",
+      "kind": "resource",
+      "title": "What the student sees as the link title",
+      "description": "Why this link is worth clicking, one or two sentences.",
+      "url": "https://example.com/resource",
+      "youtubeId": null,
+      "channel": null,
+      "chapter": null,
+      "topic": null,
+      "tags": ["example"],
+      "difficulty": null,
+      "featured": false,
+      "status": "published",
+      "contributor": "Your name",
+      "verification": "pending",
+      "lastVerifiedAt": null,
+      "licence": null,
+      "copyrightStatus": "unknown",
+      "sourcePublisher": null,
+      "sourceInstitution": null,
+      "sourceAuthor": null
+    }
+  ]
+}
