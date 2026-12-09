@@ -33,7 +33,7 @@
       "pattern": "^[0-9]{4}-[0-9]{2}$"
     },
     "description": { "type": "string", "minLength": 1 },
-    "syllabusUrl": { "type": ["string", "null"], "pattern": "^https://" },
+    "syllabusUrl": { "type": ["string", "null"], "pattern": "^(/|https://)" },
     "updatedAt": {
       "type": "string",
       "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]{3})?Z$"
@@ -66,7 +66,7 @@
         "kind": { "enum": ["note", "paper", "video", "resource"] },
         "title": { "type": "string", "minLength": 1 },
         "description": { "type": "string", "minLength": 1 },
-        "url": { "type": ["string", "null"], "pattern": "^https://" },
+        "url": { "type": ["string", "null"], "pattern": "^(/|https://)" },
         "youtubeId": { "type": ["string", "null"] },
         "channel": { "type": ["string", "null"] },
         "chapter": { "type": ["string", "null"] },

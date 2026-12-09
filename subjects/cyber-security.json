@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "slug": "cyber-security",
+  "name": "Cyber Security",
+  "code": "BCA-503",
+  "programme": "BCA",
+  "university": "Guru Gobind Singh Indraprastha University",
+  "semester": 5,
+  "academicYear": null,
+  "description": "Common attacks, web security, basic cryptography and incident response.",
+  "syllabusUrl": null,
+  "updatedAt": "2026-11-15T15:25:00.000Z",
+  "resources": [
+    {
+      "slug": "owasp-top-ten",
+      "kind": "resource",
+      "title": "OWASP Top 10",
+      "description": "The current list of the most common web application security risks, with examples and fixes. Read it before building any login form.",
+      "url": "https://owasp.org/www-project-top-ten/",
+      "youtubeId": null,
+      "channel": null,
+      "chapter": "Unit 2",
+      "topic": "Web security",
+      "tags": [
+        "owasp",
+        "security",
+        "web"
+      ],
+      "difficulty": null,
+      "featured": true,
+      "status": "published",
+      "contributor": "Sana Khan",
+      "verification": "pending",
+      "lastVerifiedAt": null,
+      "licence": null,
+      "copyrightStatus": "unknown",
+      "sourcePublisher": null,
+      "sourceInstitution": null,
+      "sourceAuthor": null
+    }
+  ]
+}

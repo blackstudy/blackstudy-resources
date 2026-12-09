@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "slug": "programming-in-c",
+  "name": "Programming in C",
+  "code": "BCA-102",
+  "programme": "BCA",
+  "university": "Guru Gobind Singh Indraprastha University",
+  "semester": 1,
+  "academicYear": null,
+  "description": "C syntax, loops, functions, arrays, pointers and structures, with small programs.",
+  "syllabusUrl": null,
+  "updatedAt": "2026-11-24T08:45:00.000Z",
+  "resources": [
+    {
+      "slug": "c-pointers-guide",
+      "kind": "note",
+      "title": "Pointers in C, explained simply",
+      "description": "Address arithmetic, arrays vs pointers, and the pass-by-reference examples your C practical keeps asking for.",
+      "url": "https://www.geeksforgeeks.org/c-pointers/",
+      "youtubeId": null,
+      "channel": null,
+      "chapter": "Unit 4",
+      "topic": "Pointers",
+      "tags": [
+        "c",
+        "pointers",
+        "memory"
+      ],
+      "difficulty": null,
+      "featured": false,
+      "status": "published",
+      "contributor": "Rohan Verma",
+      "verification": "pending",
+      "lastVerifiedAt": null,
+      "licence": null,
+      "copyrightStatus": "unknown",
+      "sourcePublisher": null,
+      "sourceInstitution": null,
+      "sourceAuthor": null
+    }
+  ]
+}

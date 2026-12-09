@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "slug": "data-structures",
+  "name": "Data Structures",
+  "code": "BCA-201",
+  "programme": "BCA",
+  "university": "Guru Gobind Singh Indraprastha University",
+  "semester": 2,
+  "academicYear": null,
+  "description": "Arrays, linked lists, stacks, queues, trees and graphs, with time complexity.",
+  "syllabusUrl": null,
+  "updatedAt": "2026-11-27T17:20:00.000Z",
+  "resources": [
+    {
+      "slug": "data-structures-course",
+      "kind": "video",
+      "title": "Data structures: easy to advanced",
+      "description": "Arrays, linked lists, trees, heaps and graphs, with code. Type the programs yourself, do not only watch.",
+      "url": "https://www.youtube.com/watch?v=RBSGKlAvoiM",
+      "youtubeId": "RBSGKlAvoiM",
+      "channel": "freeCodeCamp.org",
+      "chapter": "Full course",
+      "topic": "Data structures",
+      "tags": [
+        "dsa",
+        "trees",
+        "graphs",
+        "video"
+      ],
+      "difficulty": "intermediate",
+      "featured": false,
+      "status": "published",
+      "contributor": "Ishita Rao",
+      "verification": "pending",
+      "lastVerifiedAt": null,
+      "licence": null,
+      "copyrightStatus": "unknown",
+      "sourcePublisher": null,
+      "sourceInstitution": null,
+      "sourceAuthor": null
+    }
+  ]
+}

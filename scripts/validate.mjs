@@ -40,7 +40,12 @@ const YEAR_RE = /^\d{4}-\d{2}$/;
 const errors = [];
 const fail = (where, message) => errors.push(`${where}: ${message}`);
 const isText = (v) => typeof v === "string" && v.trim().length > 0;
-const isHttps = (v) => typeof v === "string" && v.startsWith("https://");
+/**
+ * Absolute https, or a root-relative path on the site itself. A relative path
+ * resolves against the page origin when the browser loads the manifest, so
+ * "/exams/paper.pdf" stays correct without hardcoding the host anywhere.
+ */
+const isUrl = (v) => typeof v === "string" && (v.startsWith("https://") || v.startsWith("/"));
 
 const files = readdirSync(subjectsDir)
   .filter((f) => f.endsWith(".json") && !f.startsWith("_"))
@@ -87,8 +92,8 @@ for (const file of files) {
   if (data.academicYear != null && !YEAR_RE.test(String(data.academicYear))) {
     fail(rel, `"academicYear" must look like "2026-27"`);
   }
-  if (data.syllabusUrl != null && !isHttps(data.syllabusUrl)) {
-    fail(rel, `"syllabusUrl" must be an https URL`);
+  if (data.syllabusUrl != null && !isUrl(data.syllabusUrl)) {
+    fail(rel, `"syllabusUrl" must be an https URL or a site-relative path`);
   }
 
   if (!Array.isArray(data.resources)) {
@@ -120,8 +125,12 @@ for (const file of files) {
       if (!isText(r?.[field])) fail(at, `"${field}" must be a non-empty string`);
     }
 
-    if (r?.url != null && !isHttps(r.url)) fail(at, `"url" must be an https URL`);
-    if (r?.kind === "video" && !isText(r?.youtubeId)) fail(at, `kind "video" requires a "youtubeId"`);
+    if (r?.url != null && !isUrl(r.url)) fail(at, `"url" must be an https URL or a site-relative path`);
+    // A playlist has no single video id, so a YouTube link is an equal way to
+    // identify the resource. What is not allowed is a video with neither.
+    if (r?.kind === "video" && !isText(r?.youtubeId) && !isText(r?.url)) {
+      fail(at, `kind "video" needs a "youtubeId" or a "url"`);
+    }
     if (r?.lastVerifiedAt != null && !ISO_RE.test(String(r.lastVerifiedAt))) {
       fail(at, `"lastVerifiedAt" must be an ISO-8601 UTC timestamp (…Z)`);
     }

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "slug": "mathematics-2",
+  "name": "Mathematics II",
+  "code": "BCA-203",
+  "programme": "BCA",
+  "university": "Guru Gobind Singh Indraprastha University",
+  "semester": 2,
+  "academicYear": null,
+  "description": "Probability, statistics and discrete maths for computing.",
+  "syllabusUrl": null,
+  "updatedAt": "2026-11-10T09:07:00.000Z",
+  "resources": []
+}

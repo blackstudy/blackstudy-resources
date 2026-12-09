@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "slug": "design-analysis-algorithms",
+  "name": "Design and Analysis of Algorithms",
+  "code": "BCA-403",
+  "programme": "BCA",
+  "university": "Guru Gobind Singh Indraprastha University",
+  "semester": 4,
+  "academicYear": null,
+  "description": "Time complexity, divide and conquer, greedy, dynamic programming and graphs.",
+  "syllabusUrl": null,
+  "updatedAt": "2026-11-19T09:30:00.000Z",
+  "resources": [
+    {
+      "slug": "daa-greedy-vs-dp",
+      "kind": "note",
+      "title": "Greedy versus dynamic programming",
+      "description": "When a greedy choice is safe, and the classic problems where it fails. Includes the coin-change example.",
+      "url": "https://www.geeksforgeeks.org/greedy-approach-vs-dynamic-programming/",
+      "youtubeId": null,
+      "channel": null,
+      "chapter": "Unit 3",
+      "topic": "Algorithm design",
+      "tags": [
+        "greedy",
+        "dynamic-programming",
+        "algorithms"
+      ],
+      "difficulty": null,
+      "featured": false,
+      "status": "published",
+      "contributor": "Meera Joshi",
+      "verification": "pending",
+      "lastVerifiedAt": null,
+      "licence": null,
+      "copyrightStatus": "unknown",
+      "sourcePublisher": null,
+      "sourceInstitution": null,
+      "sourceAuthor": null
+    }
+  ]
+}

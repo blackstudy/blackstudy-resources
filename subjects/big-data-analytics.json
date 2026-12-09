@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "slug": "big-data-analytics",
+  "name": "Big Data Analytics",
+  "code": "BCA-602",
+  "programme": "BCA",
+  "university": "Guru Gobind Singh Indraprastha University",
+  "semester": 6,
+  "academicYear": null,
+  "description": "Distributed storage, MapReduce, Spark, and analytical pipelines.",
+  "syllabusUrl": null,
+  "updatedAt": "2026-11-10T09:24:00.000Z",
+  "resources": []
+}

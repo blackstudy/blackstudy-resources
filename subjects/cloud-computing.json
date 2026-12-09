@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "slug": "cloud-computing",
+  "name": "Cloud Computing",
+  "code": "BCA-502",
+  "programme": "BCA",
+  "university": "Guru Gobind Singh Indraprastha University",
+  "semester": 5,
+  "academicYear": null,
+  "description": "Service models, virtual machines, containers and basic cloud deployment.",
+  "syllabusUrl": null,
+  "updatedAt": "2026-11-10T09:20:00.000Z",
+  "resources": []
+}

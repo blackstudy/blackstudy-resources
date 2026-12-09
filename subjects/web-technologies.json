@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "slug": "web-technologies",
+  "name": "Web Technologies",
+  "code": "BCA-401",
+  "programme": "BCA",
+  "university": "Guru Gobind Singh Indraprastha University",
+  "semester": 4,
+  "academicYear": null,
+  "description": "HTML, CSS, JavaScript, HTTP and the basics of server-side code.",
+  "syllabusUrl": null,
+  "updatedAt": "2026-11-18T13:15:00.000Z",
+  "resources": [
+    {
+      "slug": "mdn-http-guide",
+      "kind": "resource",
+      "title": "MDN: HTTP reference",
+      "description": "Methods, status codes, caching and headers. Start with the overview, not the full header list.",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+      "youtubeId": null,
+      "channel": null,
+      "chapter": "Unit 2",
+      "topic": "HTTP",
+      "tags": [
+        "http",
+        "web",
+        "headers"
+      ],
+      "difficulty": null,
+      "featured": true,
+      "status": "published",
+      "contributor": "Aarav Mehta",
+      "verification": "pending",
+      "lastVerifiedAt": null,
+      "licence": null,
+      "copyrightStatus": "unknown",
+      "sourcePublisher": null,
+      "sourceInstitution": null,
+      "sourceAuthor": null
+    }
+  ]
+}

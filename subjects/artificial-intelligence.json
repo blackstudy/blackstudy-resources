@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "slug": "artificial-intelligence",
+  "name": "Artificial Intelligence",
+  "code": "BCA-501",
+  "programme": "BCA",
+  "university": "Guru Gobind Singh Indraprastha University",
+  "semester": 5,
+  "academicYear": null,
+  "description": "Search, knowledge representation, reasoning and a first look at machine learning.",
+  "syllabusUrl": null,
+  "updatedAt": "2026-11-10T09:19:00.000Z",
+  "resources": []
+}

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "slug": "major-project",
+  "name": "Major Project",
+  "code": "BCA-604",
+  "programme": "BCA",
+  "university": "Guru Gobind Singh Indraprastha University",
+  "semester": 6,
+  "academicYear": null,
+  "description": "Choosing a topic, building it, writing the report and presenting it.",
+  "syllabusUrl": null,
+  "updatedAt": "2026-11-10T09:26:00.000Z",
+  "resources": []
+}

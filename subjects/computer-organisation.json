@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "slug": "computer-organisation",
+  "name": "Computer Organisation and Architecture",
+  "code": "BCA-204",
+  "programme": "BCA",
+  "university": "Guru Gobind Singh Indraprastha University",
+  "semester": 2,
+  "academicYear": null,
+  "description": "CPU design, memory hierarchy, instruction sets and input/output.",
+  "syllabusUrl": null,
+  "updatedAt": "2026-11-10T09:08:00.000Z",
+  "resources": []
+}

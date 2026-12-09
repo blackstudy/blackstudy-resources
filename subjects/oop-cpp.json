@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "slug": "oop-cpp",
+  "name": "Object-Oriented Programming in C++",
+  "code": "BCA-202",
+  "programme": "BCA",
+  "university": "Guru Gobind Singh Indraprastha University",
+  "semester": 2,
+  "academicYear": null,
+  "description": "Classes, inheritance, polymorphism, templates and the STL, with examples.",
+  "syllabusUrl": null,
+  "updatedAt": "2026-11-10T09:06:00.000Z",
+  "resources": []
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "slug": "python-programming",
+  "name": "Python Programming",
+  "code": "0322303",
+  "programme": "BCA",
+  "university": "Maa Shakumbhari University",
+  "semester": 3,
+  "academicYear": null,
+  "description": "Variables, loops, functions, files and common libraries for the December exam.",
+  "syllabusUrl": null,
+  "updatedAt": "2026-11-25T11:45:00.000Z",
+  "resources": [
+    {
+      "slug": "python-full-course",
+      "kind": "video",
+      "title": "Learn Python: full course for beginners",
+      "description": "A full first course in Python, from variables to files and modules. Skip the setup part if Python is already installed.",
+      "url": "https://www.youtube.com/watch?v=rfscVS0vtbw",
+      "youtubeId": "rfscVS0vtbw",
+      "channel": "freeCodeCamp.org",
+      "chapter": "Unit 1-3",
+      "topic": "Python",
+      "tags": [
+        "python",
+        "beginner",
+        "video"
+      ],
+      "difficulty": "beginner",
+      "featured": false,
+      "status": "published",
+      "contributor": "Rohan Verma",
+      "verification": "pending",
+      "lastVerifiedAt": null,
+      "licence": null,
+      "copyrightStatus": "unknown",
+      "sourcePublisher": null,
+      "sourceInstitution": null,
+      "sourceAuthor": null
+    },
+    {
+      "slug": "python-official-tutorial",
+      "kind": "resource",
+      "title": "The Python tutorial",
+      "description": "The official Python tutorial. Clear for syntax, and every example runs without extra setup.",
+      "url": "https://docs.python.org/3/tutorial/",
+      "youtubeId": null,
+      "channel": null,
+      "chapter": "Unit 1-2",
+      "topic": "Python basics",
+      "tags": [
+        "python",
+        "syntax",
+        "reference"
+      ],
+      "difficulty": null,
+      "featured": false,
+      "status": "published",
+      "contributor": "Ishita Rao",
+      "verification": "pending",
+      "lastVerifiedAt": null,
+      "licence": null,
+      "copyrightStatus": "unknown",
+      "sourcePublisher": null,
+      "sourceInstitution": null,
+      "sourceAuthor": null
+    }
+  ]
+}

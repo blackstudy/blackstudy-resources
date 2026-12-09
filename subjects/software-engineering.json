@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "slug": "software-engineering",
+  "name": "Software Engineering",
+  "code": "BCA-305",
+  "programme": "BCA",
+  "university": "Guru Gobind Singh Indraprastha University",
+  "semester": 3,
+  "academicYear": null,
+  "description": "SDLC models, requirements, design, testing and project planning.",
+  "syllabusUrl": null,
+  "updatedAt": "2026-11-21T11:10:00.000Z",
+  "resources": [
+    {
+      "slug": "se-sdlc-notes",
+      "kind": "note",
+      "title": "SDLC models compared",
+      "description": "Waterfall, iterative, spiral and agile, with the trade-offs examiners look for. Includes a one-page table.",
+      "url": "https://www.geeksforgeeks.org/software-engineering-sdlc/",
+      "youtubeId": null,
+      "channel": null,
+      "chapter": "Unit 1",
+      "topic": "SDLC",
+      "tags": [
+        "sdlc",
+        "agile",
+        "waterfall"
+      ],
+      "difficulty": null,
+      "featured": false,
+      "status": "published",
+      "contributor": "Kabir Sethi",
+      "verification": "pending",
+      "lastVerifiedAt": null,
+      "licence": null,
+      "copyrightStatus": "unknown",
+      "sourcePublisher": null,
+      "sourceInstitution": null,
+      "sourceAuthor": null
+    }
+  ]
+}

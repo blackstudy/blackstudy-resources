@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "slug": "digital-electronics",
+  "name": "Digital Electronics",
+  "code": "BCA-104",
+  "programme": "BCA",
+  "university": "Guru Gobind Singh Indraprastha University",
+  "semester": 1,
+  "academicYear": null,
+  "description": "Logic gates, Boolean algebra, combinational and sequential circuits.",
+  "syllabusUrl": null,
+  "updatedAt": "2026-11-10T09:03:00.000Z",
+  "resources": []
+}

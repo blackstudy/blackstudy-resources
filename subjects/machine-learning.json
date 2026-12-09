@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "slug": "machine-learning",
+  "name": "Machine Learning",
+  "code": "BCA-601",
+  "programme": "BCA",
+  "university": "Guru Gobind Singh Indraprastha University",
+  "semester": 6,
+  "academicYear": null,
+  "description": "Supervised and unsupervised learning, model evaluation and responsible use.",
+  "syllabusUrl": null,
+  "updatedAt": "2026-11-10T09:23:00.000Z",
+  "resources": []
+}
