@@ -12,6 +12,7 @@
   "updatedAt": "2026-11-19T09:30:00.000Z",
   "resources": [
     {
+      "id": "20000000-0000-4000-8000-000000000006",
       "slug": "daa-greedy-vs-dp",
       "kind": "note",
       "title": "Greedy versus dynamic programming",
@@ -21,6 +22,7 @@
       "channel": null,
       "chapter": "Unit 3",
       "topic": "Algorithm design",
+      "syllabusUnitId": null,
       "tags": [
         "greedy",
         "dynamic-programming",
@@ -34,9 +36,13 @@
       "lastVerifiedAt": null,
       "licence": null,
       "copyrightStatus": "unknown",
+      "linkStatus": "redirected",
+      "linkCheckedAt": "2026-12-08",
       "sourcePublisher": null,
       "sourceInstitution": null,
-      "sourceAuthor": null
+      "sourceAuthor": null,
+      "createdAt": "2026-11-19T09:30:00.000Z",
+      "updatedAt": "2026-11-19T09:30:00.000Z"
     }
   ]
 }

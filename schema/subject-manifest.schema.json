@@ -48,6 +48,7 @@
       "type": "object",
       "additionalProperties": false,
       "required": [
+        "id",
         "slug",
         "kind",
         "title",
@@ -55,9 +56,17 @@
         "status",
         "contributor",
         "verification",
-        "copyrightStatus"
+        "copyrightStatus",
+        "linkStatus",
+        "createdAt",
+        "updatedAt"
       ],
       "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "D1 primary key. The subject page joins paper solutions onto resources with it."
+        },
         "slug": {
           "type": "string",
           "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
@@ -71,6 +80,10 @@
         "channel": { "type": ["string", "null"] },
         "chapter": { "type": ["string", "null"] },
         "topic": { "type": ["string", "null"] },
+        "syllabusUnitId": {
+          "type": ["string", "null"],
+          "description": "Optional link to a syllabus unit. The subject page filters materials by unit with it."
+        },
         "tags": {
           "type": "array",
           "items": { "type": "string" },
@@ -109,7 +122,25 @@
         },
         "sourcePublisher": { "type": ["string", "null"] },
         "sourceInstitution": { "type": ["string", "null"] },
-        "sourceAuthor": { "type": ["string", "null"] }
+        "sourceAuthor": { "type": ["string", "null"] },
+        "linkStatus": {
+          "enum": ["unknown", "working", "redirected", "unavailable"],
+          "description": "Kept because the D1 column is NOT NULL; a null here would mean 'unknown' anyway."
+        },
+        "linkCheckedAt": {
+          "type": ["string", "null"],
+          "pattern": "^([0-9]{4}-[0-9]{2}-[0-9]{2}|[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]{3})?Z)$",
+          "description": "Usually a calendar date (the link audit); older rows carry a full timestamp. Passed through from D1 unchanged."
+        },
+        "createdAt": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]{3})?Z$",
+          "description": "Sorts resources newest-first on the subject page, matching the D1 query it replaces."
+        },
+        "updatedAt": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]{3})?Z$"
+        }
       }
     }
   }

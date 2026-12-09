@@ -12,6 +12,7 @@
   "updatedAt": "2026-12-06T00:00:00.000Z",
   "resources": [
     {
+      "id": "20000000-0000-4000-8000-000000000004",
       "slug": "cn-osi-tcp-model",
       "kind": "note",
       "title": "OSI and TCP/IP models",
@@ -21,6 +22,7 @@
       "channel": null,
       "chapter": "Unit 1",
       "topic": "Network models",
+      "syllabusUnitId": null,
       "tags": [
         "osi",
         "tcp-ip",
@@ -34,11 +36,16 @@
       "lastVerifiedAt": null,
       "licence": null,
       "copyrightStatus": "unknown",
+      "linkStatus": "unknown",
+      "linkCheckedAt": null,
       "sourcePublisher": null,
       "sourceInstitution": null,
-      "sourceAuthor": null
+      "sourceAuthor": null,
+      "createdAt": "2026-11-22T16:30:00.000Z",
+      "updatedAt": "2026-11-22T16:30:00.000Z"
     },
     {
+      "id": "20000000-0000-4000-8000-000000000020",
       "slug": "cn-paper-archive",
       "kind": "paper",
       "title": "Computer Networks paper archive",
@@ -48,6 +55,7 @@
       "channel": null,
       "chapter": null,
       "topic": null,
+      "syllabusUnitId": null,
       "tags": [
         "paper",
         "networks",
@@ -61,11 +69,16 @@
       "lastVerifiedAt": null,
       "licence": null,
       "copyrightStatus": "official_link_only",
+      "linkStatus": "working",
+      "linkCheckedAt": "2026-12-08",
       "sourcePublisher": null,
       "sourceInstitution": "Guru Gobind Singh Indraprastha University",
-      "sourceAuthor": null
+      "sourceAuthor": null,
+      "createdAt": "2026-11-09T15:40:00.000Z",
+      "updatedAt": "2026-11-09T15:40:00.000Z"
     },
     {
+      "id": "20000000-0000-4000-8000-000000000017",
       "slug": "computer-networks-course",
       "kind": "video",
       "title": "Computer networks: full course",
@@ -75,6 +88,7 @@
       "channel": "freeCodeCamp.org",
       "chapter": "Full course",
       "topic": "Networking",
+      "syllabusUnitId": null,
       "tags": [
         "networks",
         "tcp-ip",
@@ -89,9 +103,13 @@
       "lastVerifiedAt": null,
       "licence": null,
       "copyrightStatus": "unknown",
+      "linkStatus": "unknown",
+      "linkCheckedAt": "2026-12-08",
       "sourcePublisher": null,
       "sourceInstitution": null,
-      "sourceAuthor": null
+      "sourceAuthor": null,
+      "createdAt": "2026-11-20T14:10:00.000Z",
+      "updatedAt": "2026-11-20T14:10:00.000Z"
     }
   ]
 }

@@ -12,6 +12,7 @@
   "updatedAt": "2026-12-06T00:00:00.000Z",
   "resources": [
     {
+      "id": "20000000-0000-4000-8000-000000000019",
       "slug": "os-paper-archive",
       "kind": "paper",
       "title": "Operating Systems paper archive",
@@ -21,6 +22,7 @@
       "channel": null,
       "chapter": null,
       "topic": null,
+      "syllabusUnitId": null,
       "tags": [
         "paper",
         "os",
@@ -34,11 +36,16 @@
       "lastVerifiedAt": null,
       "licence": null,
       "copyrightStatus": "official_link_only",
+      "linkStatus": "working",
+      "linkCheckedAt": "2026-12-08",
       "sourcePublisher": null,
       "sourceInstitution": "Guru Gobind Singh Indraprastha University",
-      "sourceAuthor": null
+      "sourceAuthor": null,
+      "createdAt": "2026-11-11T12:00:00.000Z",
+      "updatedAt": "2026-11-11T12:00:00.000Z"
     },
     {
+      "id": "20000000-0000-4000-8000-000000000012",
       "slug": "ostep-book",
       "kind": "resource",
       "title": "Operating Systems: Three Easy Pieces",
@@ -48,6 +55,7 @@
       "channel": null,
       "chapter": "Full book",
       "topic": "Operating systems",
+      "syllabusUnitId": null,
       "tags": [
         "os",
         "textbook",
@@ -61,11 +69,16 @@
       "lastVerifiedAt": null,
       "licence": null,
       "copyrightStatus": "unknown",
+      "linkStatus": "unknown",
+      "linkCheckedAt": "2026-12-08",
       "sourcePublisher": null,
       "sourceInstitution": null,
-      "sourceAuthor": null
+      "sourceAuthor": null,
+      "createdAt": "2026-11-13T18:00:00.000Z",
+      "updatedAt": "2026-11-13T18:00:00.000Z"
     },
     {
+      "id": "20000000-0000-4000-8000-000000000002",
       "slug": "ostep-cpu-scheduling",
       "kind": "note",
       "title": "CPU scheduling notes",
@@ -75,6 +88,7 @@
       "channel": null,
       "chapter": "Chapter 7",
       "topic": "CPU scheduling",
+      "syllabusUnitId": "40000000-0000-4000-8000-000000000005",
       "tags": [
         "scheduling",
         "fcfs",
@@ -89,9 +103,13 @@
       "lastVerifiedAt": null,
       "licence": null,
       "copyrightStatus": "open_licence",
+      "linkStatus": "working",
+      "linkCheckedAt": "2026-12-08",
       "sourcePublisher": "OSTEP / Arpaci-Dusseau",
       "sourceInstitution": "University of Wisconsin-Madison",
-      "sourceAuthor": null
+      "sourceAuthor": null,
+      "createdAt": "2026-11-26T14:05:00.000Z",
+      "updatedAt": "2026-11-26T14:05:00.000Z"
     }
   ]
 }

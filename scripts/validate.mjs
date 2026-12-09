@@ -32,9 +32,12 @@ const COPYRIGHT = [
   "permission_granted",
   "unknown",
 ];
+const LINK_STATUSES = ["unknown", "working", "redirected", "unavailable"];
 
 const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const ISO_RE = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{3})?Z$/;
+/** The link audit writes a calendar date, not a timestamp. */
+const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const YEAR_RE = /^\d{4}-\d{2}$/;
 
 const errors = [];
@@ -111,6 +114,32 @@ for (const file of files) {
       fail(at, `resource slug "${r.slug}" already used in ${resourceSlugs.get(r.slug)}`);
     } else {
       resourceSlugs.set(r.slug, rel);
+    }
+
+    if (!isText(r?.id)) fail(at, `"id" must be a non-empty string`);
+    if (r?.syllabusUnitId != null && !isText(r.syllabusUnitId)) {
+      fail(at, `"syllabusUnitId" must be a non-empty string or null`);
+    }
+    if (!LINK_STATUSES.includes(r?.linkStatus)) {
+      fail(at, `"linkStatus" must be one of: ${LINK_STATUSES.join(", ")}`);
+    }
+    for (const field of ["createdAt", "updatedAt"]) {
+      if (r?.[field] != null && !ISO_RE.test(String(r[field]))) {
+        fail(at, `"${field}" must be an ISO-8601 UTC timestamp (…Z)`);
+      }
+    }
+    // D1 is mixed on purpose: the link audit writes a calendar date, older seed
+    // rows carry a full timestamp. The manifest passes the value through
+    // unchanged rather than silently truncating it.
+    if (
+      r?.linkCheckedAt != null &&
+      !DATE_RE.test(String(r.linkCheckedAt)) &&
+      !ISO_RE.test(String(r.linkCheckedAt))
+    ) {
+      fail(at, `"linkCheckedAt" must be a calendar date (YYYY-MM-DD) or an ISO-8601 UTC timestamp`);
+    }
+    if (isText(r?.createdAt) && isText(r?.updatedAt) && r.updatedAt < r.createdAt) {
+      fail(at, `"updatedAt" must not precede "createdAt"`);
     }
 
     if (!KINDS.includes(r?.kind)) fail(at, `"kind" must be one of: ${KINDS.join(", ")}`);

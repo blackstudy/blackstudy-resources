@@ -12,6 +12,7 @@
   "updatedAt": "2026-12-08T12:30:00.000Z",
   "resources": [
     {
+      "id": "20000000-0000-4000-8000-000000000030",
       "slug": "dbms-2026-question-paper",
       "kind": "paper",
       "title": "BCA III Semester DBMS question paper (0322302), 8 December 2026",
@@ -21,6 +22,7 @@
       "channel": null,
       "chapter": null,
       "topic": "End-semester paper",
+      "syllabusUnitId": null,
       "tags": [
         "paper",
         "dbms",
@@ -37,11 +39,16 @@
       "lastVerifiedAt": "2026-12-08T12:30:00.000Z",
       "licence": null,
       "copyrightStatus": "fair_reference",
+      "linkStatus": "working",
+      "linkCheckedAt": "2026-12-08T12:30:00.000Z",
       "sourcePublisher": "Shri Ram College (Autonomous)",
       "sourceInstitution": "Maa Shakumbhari University",
-      "sourceAuthor": null
+      "sourceAuthor": null,
+      "createdAt": "2026-12-08T12:30:00.000Z",
+      "updatedAt": "2026-12-08T12:30:00.000Z"
     },
     {
+      "id": "20000000-0000-4000-8000-000000000022",
       "slug": "dbms-course-saumya-singh",
       "kind": "video",
       "title": "Free job-ready DBMS course (part 1)",
@@ -51,6 +58,7 @@
       "channel": "Saumya Singh",
       "chapter": "Unit 1",
       "topic": "DBMS fundamentals",
+      "syllabusUnitId": null,
       "tags": [
         "dbms",
         "er-model",
@@ -65,11 +73,16 @@
       "lastVerifiedAt": null,
       "licence": null,
       "copyrightStatus": "unknown",
+      "linkStatus": "unknown",
+      "linkCheckedAt": null,
       "sourcePublisher": null,
       "sourceInstitution": null,
-      "sourceAuthor": null
+      "sourceAuthor": null,
+      "createdAt": "2026-12-02T09:05:00.000Z",
+      "updatedAt": "2026-12-02T09:05:00.000Z"
     },
     {
+      "id": "20000000-0000-4000-8000-000000000001",
       "slug": "dbms-normalisation-cheatsheet",
       "kind": "note",
       "title": "Normalisation: 1NF to BCNF",
@@ -79,6 +92,7 @@
       "channel": null,
       "chapter": "Unit 3",
       "topic": "Normalisation",
+      "syllabusUnitId": "40000000-0000-4000-8000-000000000003",
       "tags": [
         "normalisation",
         "bcnf",
@@ -94,11 +108,16 @@
       "lastVerifiedAt": null,
       "licence": null,
       "copyrightStatus": "fair_reference",
+      "linkStatus": "unknown",
+      "linkCheckedAt": null,
       "sourcePublisher": "GeeksforGeeks",
       "sourceInstitution": null,
-      "sourceAuthor": null
+      "sourceAuthor": null,
+      "createdAt": "2026-11-28T10:20:00.000Z",
+      "updatedAt": "2026-11-28T10:20:00.000Z"
     },
     {
+      "id": "20000000-0000-4000-8000-000000000018",
       "slug": "dbms-paper-archive",
       "kind": "paper",
       "title": "DBMS end-semester paper archive",
@@ -108,6 +127,7 @@
       "channel": null,
       "chapter": null,
       "topic": null,
+      "syllabusUnitId": null,
       "tags": [
         "paper",
         "dbms",
@@ -121,11 +141,16 @@
       "lastVerifiedAt": null,
       "licence": null,
       "copyrightStatus": "official_link_only",
+      "linkStatus": "working",
+      "linkCheckedAt": "2026-12-08",
       "sourcePublisher": null,
       "sourceInstitution": "Guru Gobind Singh Indraprastha University",
-      "sourceAuthor": null
+      "sourceAuthor": null,
+      "createdAt": "2026-11-12T10:30:00.000Z",
+      "updatedAt": "2026-11-12T10:30:00.000Z"
     },
     {
+      "id": "20000000-0000-4000-8000-000000000023",
       "slug": "mongodb-crash-course",
       "kind": "video",
       "title": "MongoDB crash course (with handbook)",
@@ -135,6 +160,7 @@
       "channel": "CodeWithHarry",
       "chapter": "Elective",
       "topic": "NoSQL",
+      "syllabusUnitId": null,
       "tags": [
         "mongodb",
         "nosql",
@@ -148,11 +174,16 @@
       "lastVerifiedAt": null,
       "licence": null,
       "copyrightStatus": "unknown",
+      "linkStatus": "unknown",
+      "linkCheckedAt": null,
       "sourcePublisher": null,
       "sourceInstitution": null,
-      "sourceAuthor": null
+      "sourceAuthor": null,
+      "createdAt": "2026-12-02T09:10:00.000Z",
+      "updatedAt": "2026-12-02T09:10:00.000Z"
     },
     {
+      "id": "20000000-0000-4000-8000-000000000011",
       "slug": "nptel-dbms",
       "kind": "resource",
       "title": "NPTEL: Database Management Systems",
@@ -162,6 +193,7 @@
       "channel": null,
       "chapter": "Full course",
       "topic": "DBMS",
+      "syllabusUnitId": null,
       "tags": [
         "dbms",
         "nptel",
@@ -175,11 +207,16 @@
       "lastVerifiedAt": null,
       "licence": null,
       "copyrightStatus": "unknown",
+      "linkStatus": "working",
+      "linkCheckedAt": "2026-12-08",
       "sourcePublisher": null,
       "sourceInstitution": null,
-      "sourceAuthor": null
+      "sourceAuthor": null,
+      "createdAt": "2026-11-14T09:50:00.000Z",
+      "updatedAt": "2026-11-14T09:50:00.000Z"
     },
     {
+      "id": "20000000-0000-4000-8000-000000000013",
       "slug": "sql-full-course",
       "kind": "video",
       "title": "SQL tutorial: full database course",
@@ -189,6 +226,7 @@
       "channel": "freeCodeCamp.org",
       "chapter": "Unit 2-3",
       "topic": "SQL",
+      "syllabusUnitId": "40000000-0000-4000-8000-000000000002",
       "tags": [
         "sql",
         "joins",
@@ -202,11 +240,16 @@
       "lastVerifiedAt": null,
       "licence": null,
       "copyrightStatus": "fair_reference",
+      "linkStatus": "unknown",
+      "linkCheckedAt": null,
       "sourcePublisher": "freeCodeCamp.org",
       "sourceInstitution": null,
-      "sourceAuthor": null
+      "sourceAuthor": null,
+      "createdAt": "2026-11-29T09:15:00.000Z",
+      "updatedAt": "2026-11-29T09:15:00.000Z"
     },
     {
+      "id": "20000000-0000-4000-8000-000000000021",
       "slug": "sql-tutorial-mysql",
       "kind": "video",
       "title": "SQL tutorial for beginners (complete MySQL course)",
@@ -216,6 +259,7 @@
       "channel": "CodeWithHarry",
       "chapter": "Unit 2-3",
       "topic": "SQL",
+      "syllabusUnitId": null,
       "tags": [
         "sql",
         "mysql",
@@ -229,9 +273,13 @@
       "lastVerifiedAt": null,
       "licence": null,
       "copyrightStatus": "unknown",
+      "linkStatus": "unknown",
+      "linkCheckedAt": null,
       "sourcePublisher": null,
       "sourceInstitution": null,
-      "sourceAuthor": null
+      "sourceAuthor": null,
+      "createdAt": "2026-12-02T09:00:00.000Z",
+      "updatedAt": "2026-12-02T09:00:00.000Z"
     }
   ]
 }

@@ -12,6 +12,7 @@
   "updatedAt": "2026-11-24T08:45:00.000Z",
   "resources": [
     {
+      "id": "20000000-0000-4000-8000-000000000003",
       "slug": "c-pointers-guide",
       "kind": "note",
       "title": "Pointers in C, explained simply",
@@ -21,6 +22,7 @@
       "channel": null,
       "chapter": "Unit 4",
       "topic": "Pointers",
+      "syllabusUnitId": null,
       "tags": [
         "c",
         "pointers",
@@ -34,9 +36,13 @@
       "lastVerifiedAt": null,
       "licence": null,
       "copyrightStatus": "unknown",
+      "linkStatus": "unknown",
+      "linkCheckedAt": null,
       "sourcePublisher": null,
       "sourceInstitution": null,
-      "sourceAuthor": null
+      "sourceAuthor": null,
+      "createdAt": "2026-11-24T08:45:00.000Z",
+      "updatedAt": "2026-11-24T08:45:00.000Z"
     }
   ]
 }

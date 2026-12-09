@@ -12,6 +12,7 @@
   "updatedAt": "2026-12-06T11:55:00.000Z",
   "resources": [
     {
+      "id": "20000000-0000-4000-8000-0000000000c2",
       "slug": "class-10-maths-kaise-padhte-hain",
       "kind": "note",
       "title": "Class 10 Maths: Kaise padhte hain",
@@ -21,6 +22,7 @@
       "channel": null,
       "chapter": "Study plan",
       "topic": "Method",
+      "syllabusUnitId": null,
       "tags": [
         "class-10",
         "cbse",
@@ -35,11 +37,16 @@
       "lastVerifiedAt": null,
       "licence": null,
       "copyrightStatus": "unknown",
+      "linkStatus": "unknown",
+      "linkCheckedAt": null,
       "sourcePublisher": null,
       "sourceInstitution": null,
-      "sourceAuthor": null
+      "sourceAuthor": null,
+      "createdAt": "2026-12-06T11:55:00.000Z",
+      "updatedAt": "2026-12-06T11:55:00.000Z"
     },
     {
+      "id": "20000000-0000-4000-8000-0000000000c1",
       "slug": "class-10-maths-kya-padhte-hain",
       "kind": "note",
       "title": "Class 10 Maths: Kya padhte hain",
@@ -49,6 +56,7 @@
       "channel": null,
       "chapter": "Full syllabus",
       "topic": "Syllabus map",
+      "syllabusUnitId": null,
       "tags": [
         "class-10",
         "cbse",
@@ -63,11 +71,16 @@
       "lastVerifiedAt": null,
       "licence": null,
       "copyrightStatus": "unknown",
+      "linkStatus": "unknown",
+      "linkCheckedAt": null,
       "sourcePublisher": null,
       "sourceInstitution": null,
-      "sourceAuthor": null
+      "sourceAuthor": null,
+      "createdAt": "2026-12-06T11:55:00.000Z",
+      "updatedAt": "2026-12-06T11:55:00.000Z"
     },
     {
+      "id": "20000000-0000-4000-8000-0000000000c3",
       "slug": "class-10-maths-kyon-zaroori",
       "kind": "resource",
       "title": "Class 10 Maths: Kyun zaroori hai",
@@ -77,6 +90,7 @@
       "channel": null,
       "chapter": "Overview",
       "topic": "Why maths",
+      "syllabusUnitId": null,
       "tags": [
         "class-10",
         "cbse",
@@ -91,9 +105,13 @@
       "lastVerifiedAt": null,
       "licence": null,
       "copyrightStatus": "unknown",
+      "linkStatus": "unknown",
+      "linkCheckedAt": null,
       "sourcePublisher": null,
       "sourceInstitution": null,
-      "sourceAuthor": null
+      "sourceAuthor": null,
+      "createdAt": "2026-12-06T11:55:00.000Z",
+      "updatedAt": "2026-12-06T11:55:00.000Z"
     }
   ]
 }

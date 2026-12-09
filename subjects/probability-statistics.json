@@ -12,6 +12,7 @@
   "updatedAt": "2026-12-06T00:00:00.000Z",
   "resources": [
     {
+      "id": "20000000-0000-4000-8000-000000000024",
       "slug": "bj-scholars-playlist",
       "kind": "video",
       "title": "BJ Scholars: Probability & Statistics complete syllabus",
@@ -21,6 +22,7 @@
       "channel": "BJ SCHOLARS",
       "chapter": "Full course",
       "topic": "Probability and Statistics",
+      "syllabusUnitId": null,
       "tags": [
         "video",
         "probability-statistics",
@@ -35,11 +37,16 @@
       "lastVerifiedAt": null,
       "licence": null,
       "copyrightStatus": "unknown",
+      "linkStatus": "unknown",
+      "linkCheckedAt": null,
       "sourcePublisher": null,
       "sourceInstitution": null,
-      "sourceAuthor": null
+      "sourceAuthor": null,
+      "createdAt": "2026-12-02T09:30:00.000Z",
+      "updatedAt": "2026-12-02T09:30:00.000Z"
     },
     {
+      "id": "20000000-0000-4000-8000-000000000025",
       "slug": "dream-maths-probability-one-shot",
       "kind": "video",
       "title": "Probability in one shot: full chapter",
@@ -49,6 +56,7 @@
       "channel": "Dream Maths",
       "chapter": "Unit III",
       "topic": "Probability",
+      "syllabusUnitId": "40000000-0000-4000-8000-000000000008",
       "tags": [
         "video",
         "probability",
@@ -63,11 +71,16 @@
       "lastVerifiedAt": null,
       "licence": null,
       "copyrightStatus": "fair_reference",
+      "linkStatus": "unknown",
+      "linkCheckedAt": null,
       "sourcePublisher": null,
       "sourceInstitution": null,
-      "sourceAuthor": null
+      "sourceAuthor": null,
+      "createdAt": "2026-12-02T09:30:00.000Z",
+      "updatedAt": "2026-12-02T09:30:00.000Z"
     },
     {
+      "id": "20000000-0000-4000-8000-000000000027",
       "slug": "msu-syllabus-pdf",
       "kind": "note",
       "title": "MSU: Probability & Statistics syllabus (NEP-2020)",
@@ -77,6 +90,7 @@
       "channel": null,
       "chapter": "Unit I-IV",
       "topic": "Syllabus",
+      "syllabusUnitId": null,
       "tags": [
         "note",
         "syllabus",
@@ -91,11 +105,16 @@
       "lastVerifiedAt": null,
       "licence": null,
       "copyrightStatus": "unknown",
+      "linkStatus": "working",
+      "linkCheckedAt": "2026-12-08",
       "sourcePublisher": null,
       "sourceInstitution": null,
-      "sourceAuthor": null
+      "sourceAuthor": null,
+      "createdAt": "2026-12-02T09:30:00.000Z",
+      "updatedAt": "2026-12-02T09:30:00.000Z"
     },
     {
+      "id": "20000000-0000-4000-8000-000000000026",
       "slug": "srcmzn-question-bank",
       "kind": "paper",
       "title": "Shri Ram College: Probability & Statistics question bank",
@@ -105,6 +124,7 @@
       "channel": null,
       "chapter": null,
       "topic": null,
+      "syllabusUnitId": null,
       "tags": [
         "paper",
         "question-bank",
@@ -119,9 +139,13 @@
       "lastVerifiedAt": null,
       "licence": null,
       "copyrightStatus": "unknown",
+      "linkStatus": "working",
+      "linkCheckedAt": "2026-12-08",
       "sourcePublisher": null,
       "sourceInstitution": null,
-      "sourceAuthor": null
+      "sourceAuthor": null,
+      "createdAt": "2026-12-02T09:30:00.000Z",
+      "updatedAt": "2026-12-02T09:30:00.000Z"
     }
   ]
 }

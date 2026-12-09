@@ -12,6 +12,7 @@
   "updatedAt": "2026-11-21T11:10:00.000Z",
   "resources": [
     {
+      "id": "20000000-0000-4000-8000-000000000005",
       "slug": "se-sdlc-notes",
       "kind": "note",
       "title": "SDLC models compared",
@@ -21,6 +22,7 @@
       "channel": null,
       "chapter": "Unit 1",
       "topic": "SDLC",
+      "syllabusUnitId": null,
       "tags": [
         "sdlc",
         "agile",
@@ -34,9 +36,13 @@
       "lastVerifiedAt": null,
       "licence": null,
       "copyrightStatus": "unknown",
+      "linkStatus": "unavailable",
+      "linkCheckedAt": "2026-12-08",
       "sourcePublisher": null,
       "sourceInstitution": null,
-      "sourceAuthor": null
+      "sourceAuthor": null,
+      "createdAt": "2026-11-21T11:10:00.000Z",
+      "updatedAt": "2026-11-21T11:10:00.000Z"
     }
   ]
 }
