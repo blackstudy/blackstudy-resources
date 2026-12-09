@@ -69,3 +69,23 @@ immediately, and point the app at that tag.
 See [`schema/subject-manifest.schema.json`](schema/subject-manifest.schema.json).
 Fields mirror the `subjects` and `resources` tables in BlackStudy's D1 database
 so data can move in either direction without a rewrite.
+
+### Who reads this repository
+
+The BlackStudy site renders from here, not just from its own database:
+
+| Site page | File |
+|---|---|
+| `/subjects/<slug>` | `subjects/<slug>.json` |
+| `/subjects`, `/courses`, `/`, `sitemap.xml`, `llms.txt`, the v1 API | `index/subjects.json` |
+
+Every read is guarded. The site compares what it fetched against a cheap
+aggregate of its own database and falls back to querying D1 directly whenever
+the two disagree — a manifest older than the subject row, an index whose
+subject count no longer matches, a file that fails its shape check. So a slow
+or stale CDN makes the site no worse than it was, and a change made in the
+admin appears immediately rather than waiting out the 12-hour `@main` cache.
+
+The fields are therefore a contract, not a convenience: dropping one that the
+site reads breaks a page, and the schema's `additionalProperties: false` is
+what makes that failure loud instead of silent.
